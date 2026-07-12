@@ -1,0 +1,33 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`generatePlist > produces a valid LaunchAgent definition (golden) 1`] = `
+"<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.wojciechmikolajewski.x-bookmarks-sync</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/me/Projects/twitter-bookmarks/scripts/sync-wrapper.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/me/Projects/twitter-bookmarks</string>
+  <key>StartInterval</key>
+  <integer>1800</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/me/Projects/twitter-bookmarks/logs/launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/me/Projects/twitter-bookmarks/logs/launchd.log</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+</dict>
+</plist>
+"
+`;

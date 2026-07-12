@@ -1,0 +1,101 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderNote > renders a plain tweet (golden) 1`] = `
+"---
+x_id: "1879000000000000001"
+author: "@someuser"
+author_name: Some User
+date: 2026-07-10T12:34:56.000Z
+url: https://x.com/someuser/status/1879000000000000001
+tags:
+  - x-bookmark
+  - software
+synced: 2026-07-12T10:00:00.000Z
+---
+
+> [!summary]
+> A short summary.
+
+A thought about software.
+
+[Original on X](https://x.com/someuser/status/1879000000000000001)
+"
+`;
+
+exports[`renderNote > renders a quoted tweet as a blockquote (golden) 1`] = `
+"---
+x_id: "1879000000000000001"
+author: "@someuser"
+author_name: Some User
+date: 2026-07-10T12:34:56.000Z
+url: https://x.com/someuser/status/1879000000000000001
+tags:
+  - x-bookmark
+  - software
+synced: 2026-07-12T10:00:00.000Z
+---
+
+> [!summary]
+> A short summary.
+
+A thought about software.
+
+> **@original:**
+> The original take.
+>
+> [quoted tweet](https://x.com/original/status/42)
+
+[Original on X](https://x.com/someuser/status/1879000000000000001)
+"
+`;
+
+exports[`renderNote > renders a thread with unrolled parts (golden) 1`] = `
+"---
+x_id: "1879000000000000001"
+author: "@someuser"
+author_name: Some User
+date: 2026-07-10T12:34:56.000Z
+url: https://x.com/someuser/status/1879000000000000001
+tags:
+  - x-bookmark
+  - software
+synced: 2026-07-12T10:00:00.000Z
+---
+
+> [!summary]
+> A short summary.
+
+A thought about software.
+
+Second tweet of the thread.
+
+Third tweet.
+
+[Original on X](https://x.com/someuser/status/1879000000000000001)
+"
+`;
+
+exports[`renderNote > renders media embeds — local asset when downloaded, remote URL otherwise (golden) 1`] = `
+"---
+x_id: "1879000000000000001"
+author: "@someuser"
+author_name: Some User
+date: 2026-07-10T12:34:56.000Z
+url: https://x.com/someuser/status/1879000000000000001
+tags:
+  - x-bookmark
+  - software
+synced: 2026-07-12T10:00:00.000Z
+---
+
+> [!summary]
+> A short summary.
+
+A thought about software.
+
+![[assets/1879000000000000001_1.jpg]]
+![](https://pbs.twimg.com/b.jpg)
+
+[Original on X](https://x.com/someuser/status/1879000000000000001)
+"
+`;

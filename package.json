@@ -1,0 +1,35 @@
+{
+  "name": "twitter-bookmarks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "X bookmarks → Obsidian vault sync, orchestrated by a Claude Code skill",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "login": "tsx scripts/login.ts",
+    "session:import": "tsx scripts/import-session.ts",
+    "fetch": "tsx scripts/fetch-bookmarks.ts",
+    "sync:process": "tsx scripts/sync-process.ts",
+    "state:rebuild": "tsx scripts/state-rebuild.ts",
+    "service:install": "tsx scripts/install-service.ts",
+    "service:uninstall": "tsx scripts/install-service.ts --uninstall"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.1.1",
+    "eslint": "10.7.0",
+    "tsx": "4.23.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.63.0",
+    "vitest": "4.1.10"
+  },
+  "dependencies": {
+    "playwright": "1.61.1",
+    "yaml": "2.9.0"
+  }
+}

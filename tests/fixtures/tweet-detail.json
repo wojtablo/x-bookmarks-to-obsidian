@@ -1,0 +1,122 @@
+{
+  "data": {
+    "threaded_conversation_with_injections_v2": {
+      "instructions": [
+        {
+          "type": "TimelineAddEntries",
+          "entries": [
+            {
+              "entryId": "tweet-1879000000000000001",
+              "content": {
+                "entryType": "TimelineTimelineItem",
+                "itemContent": {
+                  "tweet_results": {
+                    "result": {
+                      "__typename": "Tweet",
+                      "rest_id": "1879000000000000001",
+                      "core": {
+                        "user_results": {
+                          "result": {
+                            "legacy": { "screen_name": "someuser", "name": "Some User" }
+                          }
+                        }
+                      },
+                      "legacy": {
+                        "full_text": "A thought about software. (1/3)",
+                        "created_at": "Fri Jul 10 12:34:56 +0000 2026",
+                        "conversation_id_str": "1879000000000000001"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "entryId": "conversationthread-1",
+              "content": {
+                "entryType": "TimelineTimelineModule",
+                "items": [
+                  {
+                    "entryId": "conversationthread-1-tweet-1879000000000000005",
+                    "item": {
+                      "itemContent": {
+                        "tweet_results": {
+                          "result": {
+                            "__typename": "Tweet",
+                            "rest_id": "1879000000000000005",
+                            "core": {
+                              "user_results": {
+                                "result": {
+                                  "legacy": { "screen_name": "someuser", "name": "Some User" }
+                                }
+                              }
+                            },
+                            "legacy": {
+                              "full_text": "It continues here. (2/3)",
+                              "created_at": "Fri Jul 10 12:36:00 +0000 2026",
+                              "conversation_id_str": "1879000000000000001"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "entryId": "conversationthread-1-tweet-1879000000000000009",
+                    "item": {
+                      "itemContent": {
+                        "tweet_results": {
+                          "result": {
+                            "__typename": "Tweet",
+                            "rest_id": "1879000000000000009",
+                            "core": {
+                              "user_results": {
+                                "result": {
+                                  "legacy": { "screen_name": "someuser", "name": "Some User" }
+                                }
+                              }
+                            },
+                            "legacy": {
+                              "full_text": "And ends here. (3/3)",
+                              "created_at": "Fri Jul 10 12:38:00 +0000 2026",
+                              "conversation_id_str": "1879000000000000001"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "entryId": "conversationthread-1-tweet-1879000000000000010",
+                    "item": {
+                      "itemContent": {
+                        "tweet_results": {
+                          "result": {
+                            "__typename": "Tweet",
+                            "rest_id": "1879000000000000010",
+                            "core": {
+                              "user_results": {
+                                "result": {
+                                  "legacy": { "screen_name": "randomreplier", "name": "Random Replier" }
+                                }
+                              }
+                            },
+                            "legacy": {
+                              "full_text": "Great thread!",
+                              "created_at": "Fri Jul 10 12:39:00 +0000 2026",
+                              "conversation_id_str": "1879000000000000001"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

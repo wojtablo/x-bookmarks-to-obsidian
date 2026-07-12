@@ -1,0 +1,175 @@
+{
+  "data": {
+    "bookmark_timeline_v2": {
+      "timeline": {
+        "instructions": [
+          {
+            "type": "TimelineAddEntries",
+            "entries": [
+              {
+                "entryId": "tweet-1879000000000000001",
+                "sortIndex": "1000",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineTweet",
+                    "tweet_results": {
+                      "result": {
+                        "__typename": "Tweet",
+                        "rest_id": "1879000000000000001",
+                        "core": {
+                          "user_results": {
+                            "result": {
+                              "__typename": "User",
+                              "legacy": { "screen_name": "someuser", "name": "Some User" }
+                            }
+                          }
+                        },
+                        "legacy": {
+                          "full_text": "A thought about software. https://t.co/abc",
+                          "created_at": "Fri Jul 10 12:34:56 +0000 2026",
+                          "conversation_id_str": "1879000000000000001",
+                          "entities": {
+                            "urls": [
+                              {
+                                "url": "https://t.co/abc",
+                                "expanded_url": "https://example.com/article"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "tweet-1879000000000000002",
+                "sortIndex": "999",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineTweet",
+                    "tweet_results": {
+                      "result": {
+                        "__typename": "TweetWithVisibilityResults",
+                        "tweet": {
+                          "rest_id": "1879000000000000002",
+                          "core": {
+                            "user_results": {
+                              "result": {
+                                "__typename": "User",
+                                "core": { "screen_name": "mediauser", "name": "Media User" }
+                              }
+                            }
+                          },
+                          "note_tweet": {
+                            "note_tweet_results": {
+                              "result": {
+                                "text": "The long-form version of this tweet, exceeding the classic limit. See https://t.co/link1",
+                                "entity_set": {
+                                  "urls": [
+                                    {
+                                      "url": "https://t.co/link1",
+                                      "expanded_url": "https://example.com/long-read"
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          },
+                          "quoted_status_result": {
+                            "result": {
+                              "__typename": "Tweet",
+                              "rest_id": "42",
+                              "core": {
+                                "user_results": {
+                                  "result": {
+                                    "__typename": "User",
+                                    "legacy": { "screen_name": "original", "name": "Original Author" }
+                                  }
+                                }
+                              },
+                              "legacy": {
+                                "full_text": "The original take.",
+                                "created_at": "Wed Jul 01 08:00:00 +0000 2026",
+                                "conversation_id_str": "42"
+                              }
+                            }
+                          },
+                          "legacy": {
+                            "full_text": "The long-form version… https://t.co/media1 https://t.co/media2",
+                            "created_at": "Thu Jul 09 09:00:00 +0000 2026",
+                            "conversation_id_str": "1879000000000000002",
+                            "entities": { "urls": [] },
+                            "extended_entities": {
+                              "media": [
+                                {
+                                  "type": "photo",
+                                  "url": "https://t.co/media1",
+                                  "media_url_https": "https://pbs.twimg.com/media/photo1.jpg"
+                                },
+                                {
+                                  "type": "video",
+                                  "url": "https://t.co/media2",
+                                  "media_url_https": "https://pbs.twimg.com/media/thumb2.jpg",
+                                  "video_info": {
+                                    "variants": [
+                                      {
+                                        "content_type": "application/x-mpegURL",
+                                        "url": "https://video.twimg.com/playlist.m3u8"
+                                      },
+                                      {
+                                        "content_type": "video/mp4",
+                                        "bitrate": 320000,
+                                        "url": "https://video.twimg.com/low.mp4"
+                                      },
+                                      {
+                                        "content_type": "video/mp4",
+                                        "bitrate": 2176000,
+                                        "url": "https://video.twimg.com/high.mp4"
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "tweet-1879000000000000003",
+                "sortIndex": "998",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineTweet",
+                    "tweet_results": {
+                      "result": {
+                        "__typename": "TweetTombstone",
+                        "tombstone": { "text": "This Post was deleted by the Post author." }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "cursor-bottom-9999",
+                "sortIndex": "0",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "cursorType": "Bottom",
+                  "value": "HBaAgLqZ0uD…"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

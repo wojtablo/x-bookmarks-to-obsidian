@@ -1,0 +1,6 @@
+{
+  "vaultPath": "/absolute/path/to/your/Obsidian/vault",
+  "folderName": "X Bookmarks",
+  "syncIntervalMinutes": 30,
+  "mediaMode": "thumbnail"
+}
